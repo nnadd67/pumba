@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clonify - Premium Leather Bags</title>
+    <meta name="description" content="Shop the best collection of leather bags and accessories.">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container header-inner">
+            <div class="logo">
+                <img src="Logo.png" alt="Clonify" style="width: 119px; height: 36px;">
+
+            </div>
+            <nav class="nav-links">
+                <a href="#">Home</a>
+                <a href="#">Shop</a>
+                <a href="#">Product <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i></a>
+                <a href="#">Pages</a>
+            </nav>
+            <div class="header-actions">
+                <button class="action-icon"><i class="fas fa-search"></i></button>
+                <button class="action-icon"><i class="far fa-user"></i></button>
+                <button class="action-icon"><i class="far fa-heart"></i></button>
+                <button class="action-icon" id="cart-btn">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="badge">2</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-image">
+                    <img src="hero.png" alt="Man with leather backpack" id="hero-img">
+                </div>
+                <div class="hero-text">
+                    <h4>IKIGAI</h4>
+                    <h1>Leather bags worth hugging.</h1>
+                    <p>Keep your everyday style chic and on-trend with our selection 20+ styles to choose from.</p>
+                    <a href="#" class="btn-underline">See Collection <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="brand-logos">
+            <div class="container">
+                <img src="Logo Group.png" alt="Brand Logos" style="max-width: 100%; height: auto;">
+            </div>
+        </section>
+
+        <section class="featured-products">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Featured Products</h2>
+                    <div class="filter-tabs">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="featured">Featured</button>
+                        <button class="filter-btn" data-filter="new">New</button>
+                        <button class="filter-btn" data-filter="handmade">Handmade</button>
+                    </div>
+                    <div class="slider-controls">
+                        <button id="prev-btn"><i class="fas fa-arrow-left"></i></button>
+                        <button id="next-btn"><i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+                <div class="product-grid" id="product-container">
+                    <div class="product-card" data-category="featured">
+                        <div class="product-image">
+                            <span class="badge-label">Featured</span>
+                            <img src="nairo featured.png" alt="Nairo Series®">
+                        </div>
+                        <div class="product-info">
+                            <p>Featured</p>
+                            <h3>Nairo Series®</h3>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="new">
+                        <div class="product-image">
+                            <span class="badge-label">New</span>
+                            <img src="kensho series.png" alt="Kumiho Series®">
+                        </div>
+                        <div class="product-info">
+                            <p>New</p>
+                            <h3>Kumiho Series®</h3>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="handmade">
+                        <div class="product-image">
+                            <span class="badge-label">Handmade</span>
+                            <img src="atarashi.png" alt="Akanishi Series®">
+                        </div>
+                        <div class="product-info">
+                            <p>Handmade</p>
+                            <h3>Akanishi Series®</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="exclusive-offer">
+            <div class="container offer-content">
+                <div class="offer-image">
+                    <img src="exclusive.png" alt="Exclusive Offer">
+                </div>
+                <div class="offer-text">
+                    <h4>EXCLUSIVE</h4>
+                    <h2>50% OFF</h2>
+                    <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
+                    <div class="countdown" id="offer-timer">
+                        <div class="countdown-item">
+                            <span id="days">05</span>
+                            <span>days</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span id="hours">11</span>
+                            <span>hours</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span id="minutes">23</span>
+                            <span>min</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span id="seconds">02</span>
+                            <span>sec</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn-black">Shop Now</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <div class="container">
+                <div class="newsletter-box">
+                    <h2>Join our newsletter</h2>
+                    <p>Enjoy big discounts and latest updates right to your inbox.</p>
+                    <form class="subscribe-form">
+                        <i class="far fa-envelope"></i>
+                        <input type="email" placeholder="Email address" required>
+                        <button type="submit">Signup</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="craftsmanship">
+            <div class="container">
+                <div class="craft-content">
+                    <h2>Exquisite Craftsmanship</h2>
+                    <p>Produce exceptionally unique, handmade world-class religious with well-enabled process-oriented
+                        technology.</p>
+                    <a href="#" class="btn-underline">Learn more <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo footer-logo">
+                        <img src="Logo.png" alt="Clonify">
+                        Clonify
+                    </div>
+                    <p>Produce exceptionally unique, handmade world-class religious with well-enabled process.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#">Learn</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Gallery</a></li>
+                        <li><a href="#">Features</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Cookies</a></li>
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Security</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Updates</a></li>
+                        <li><a href="#">Discord</a></li>
+                        <li><a href="#">Startups</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hayyali Design. All rights reserved.</p>
+                <div class="footer-right" style="display: flex; gap: 2rem;">
+                    <div class="lang-selector">
+                        <img src="Languages.png" alt="Language"> English <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="currency-selector">
+                        USD <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <button class="close-modal"><i class="fas fa-times"></i></button>
+            <h2>Your Shopping Cart</h2>
+            <hr style="margin: 1.5rem 0; border: none; border-top: 1px solid #eee;">
+            <div id="cart-items">
+                <p>Your cart is empty.</p>
+            </div>
+            <div style="margin-top: 2rem;">
+                <button class="btn-black" style="width: 100%;">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="product-modal" class="modal">
+        <div class="modal-content"
+            style="max-width: 800px; padding: 1rem; position: relative; border-radius: 4px; background: white;">
+            <button class="close-modal" id="close-product-modal"
+                style="position: absolute; top: 10px; right: 10px; z-index: 10;"><i class="fas fa-times"></i></button>
+            <img id="modal-img" src="" alt="Product Preview"
+                style="width: 100%; height: auto; display: block; border-radius: 2px;">
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
